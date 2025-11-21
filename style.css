@@ -1,0 +1,68 @@
+:root {
+  --main: #b0b6ba;
+}
+
+
+body {
+  background-color: #d1d5d8;
+  font-family: Arial, sans-serif;
+
+}
+
+.card-container {
+  display: flex;
+  gap: 15px;
+  flex-wrap: wrap;
+}
+
+.card:hover {
+  --main: rgb(122, 122, 122);
+}
+
+.card {
+  background-color: var(--main);
+  border-radius: 20px;
+  padding: 20px;
+  text-align: center;
+  width: 150px;
+}
+
+.icon {
+  font-size: 40px;
+  margin-bottom: 10px;
+}
+
+h2 {
+  margin: 10px 0;
+}
+
+p {
+  font-size: 14px;
+  margin: 5px 0;
+}
+
+nav {
+  display: flex;
+  justify-content: space-between;
+
+
+}
+
+.extraguns {
+  display: flex;
+  gap: 20px;
+  flex-wrap: wrap;
+  
+  justify-content: left;
+  
+
+}
+video {
+  position: fixed;       
+  top: 0;
+  left: 0;
+  width: 100vw;          
+  height: 100vh;        
+  object-fit: cover;     
+  z-index: -1;           
+}
